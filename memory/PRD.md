@@ -30,7 +30,7 @@
 - Professzionális kapcsolatot és garanciát vár
 - Fix árazás és átláthatóság fontos
 
-## Már implementált funkciók (2026.02.11)
+## Már implementált funkciók (2026.02.11 - 11:40)
 
 ### Frontend (Mock adatokkal)
 ✅ **Header**
@@ -79,9 +79,10 @@
 
 ✅ **Kapcsolat szekció**
 - Kontakt űrlap (Név, Telefon, Település, Üzenet)
-- Email küldés mock implementáció (info@klima97.hu-ra)
-- Toast értesítés (Sonner)
+- **Formspree.io integráció MŰKÖDIK** - email küldés info@klima97.hu-ra
+- Toast értesítés (Sonner) sikeres küldésről
 - Elérhetőségi információk (telefon, email, hely, nyitvatartás)
+- AJAX form submission (nincs oldal újratöltés)
 
 ✅ **Footer**
 - Teljes navigáció
@@ -104,25 +105,31 @@
 - Csapatfotó (feltöltött)
 - 5 stock fotó (Unsplash/Pexels)
 
+## Email Integráció
+✅ **Formspree.io** - Sikeres implementáció
+- Endpoint: https://formspree.io/f/mwvnvrvo
+- Címzett: info@klima97.hu (automatikus továbbítás)
+- AJAX submit - nincs oldal újratöltés
+- Toast értesítés sikeres küldésről
+- Email tartalmazza: Név, Telefonszám, Település, Üzenet, Custom subject
+
 ## Prioritizált backlog
 
 ### P0 - Kritikus (következő lépések)
-1. **Backend fejlesztés**
-   - FastAPI email küldés endpoint (`/api/contact`)
-   - Email integráció (SMTP vagy szolgáltatás)
-   - MongoDB kapcsolat űrlap mentéshez
-   - Form validation backend oldalon
+1. **Email teszt**
+   - ✅ Formspree működés tesztelése
+   - ⏳ Valós email érkezés ellenőrzése (info@klima97.hu)
+   - ⏳ Email formátum ellenőrzése
 
-2. **Frontend-Backend integráció**
-   - Mock adatok lecserélése valódi API hívásokra
-   - Email küldés implementáció
-   - Error handling és loading állapotok
+2. **Tesztelés és finomítás**
+   - ⏳ Cross-browser kompatibilitás
+   - ⏳ Mobile responsive ellenőrzés
+   - ⏳ Különböző eszközökön tesztelés
 
-3. **Tesztelés**
-   - Űrlap funkció tesztelése
-   - Cross-browser kompatibilitás
-   - Mobile responsive ellenőrzés
-   - Email érkezés tesztelése
+3. **Deployment előkészítés**
+   - ⏳ Production build tesztelés
+   - ⏳ Rackhost.hu deployment guide
+   - ⏳ Domain beállítás dokumentáció
 
 ### P1 - Fontos
 - SEO optimalizáció (meta tagek, Open Graph)
