@@ -31,12 +31,34 @@ const ContactSection = () => {
 
     setIsSubmitting(true);
 
-    // Mock submission - in real implementation, this would send to backend
-    setTimeout(() => {
-      toast.success('Köszönjük az érdeklődést! 48 órán belül felvesszük veled a kapcsolatot!');
-      setFormData({ name: '', phone: '', city: '', message: '' });
+    try {
+      // Submit to Formspree
+      const response = await fetch('https://formspree.io/f/mwvnvrvo', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json'
+        },
+        body: JSON.stringify({
+          name: formData.name,
+          phone: formData.phone,
+          city: formData.city,
+          message: formData.message || 'Nincs további üzenet',
+          _subject: `Új kapcsolatfelvétel: ${formData.name} - ${formData.city}`
+        })
+      });
+
+      if (response.ok) {
+        toast.success('Köszönjük az érdeklődést! 48 órán belül felvesszük veled a kapcsolatot!');
+        setFormData({ name: '', phone: '', city: '', message: '' });
+      } else {
+        throw new Error('Hiba történt az üzenet küldése közben');
+      }
+    } catch (error) {
+      console.error('Form submission error:', error);
+      toast.error('Hiba történt az üzenet küldése közben. Kérjük, próbáld újra vagy hívj minket!');
+    } finally {
       setIsSubmitting(false);
-    }, 1000);
+    }
   };
 
   return (
