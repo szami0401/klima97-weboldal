@@ -69,8 +69,8 @@ const ContactSection = () => {
             Kérj ingyenes árajánlatot!
           </h2>
           <p className="text-xl text-slate-600 max-w-3xl mx-auto">
-            Ne várja meg a kánikulát! Kérjen időpontot az ingyenes felmérésre még ma, 
-            és élvezze a tökéletes hőmérsékletet otthonában.
+            Ne várd meg a kánikulát! Kérj időpontot az ingyenes felmérésre még ma, 
+            és élvezd a tökéletes hőmérsékletet otthonodban.
           </p>
         </div>
 
