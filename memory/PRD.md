@@ -52,8 +52,8 @@
 - CTA a szekció végén
 
 ✅ **Szolgáltatások szekció**
-- 3 szolgáltatás kártya (Klímaszerelés, Gázfűtés kiváltása, Karbantartás)
-- Ikonok (Snowflake, Flame, Wrench)
+- **4 szolgáltatás**: Klímaszerelés (legnépszerűbb), Villanyszerelés, Karbantartás, Klímajavítás
+- Modern kártya dizájn ikonokkal
 - Features lista minden szolgáltatásnál
 - Nagy banner kép professzionális technikusról
 
@@ -63,12 +63,11 @@
 - Garanciák és trust elemek
 
 ✅**Bizalom építés szekció**
-- F-gáz minősítés kiemelése
-- Trust badge-ek (2000+ ügyfél, 8+ év, 5 év garancia)
-- Márka logók (Fisher, Gree, AUX, Polar, Daikin, Mitsubishi, Midea, TCL)
+- Trust badge-ek (200+ ügyfél, 5+ év tapasztalat, 5 év garancia)
+- Márka logók (Fisher, Gree, AUX, Polar, Daikin, Fujitsu, Mitsubishi, Midea, TCL)
 
 ✅ **Vélemények szekció**
-- 4 valós stílusú ügyfél vélemény
+- 4 valós stílusú ügyfél vélemény (2025-2026-os dátumokkal)
 - 5 csillagos értékelések
 - Helyszín és dátum megjelenítés
 
