@@ -18,14 +18,15 @@ export const services = [
     title: 'Klímaszerelés',
     description: 'Esztétikus kivitelezés, megfizethető és prémium márkák. Professzionális telepítés akár 1 héten belül.',
     icon: 'snowflake',
-    features: ['Ingyenes helyszíni felmérés', 'Esztétikus csővezetés', 'Garanciával']
+    features: ['Ingyenes helyszíni felmérés', 'Esztétikus csővezetés', 'Garanciával'],
+    isPopular: true
   },
   {
     id: 2,
-    title: 'Gázfűtés kiváltása',
-    description: 'Segítünk a villanyszámla felezésében fűtésre optimalizált klímákkal. Modern, energiatakarékos megoldások.',
-    icon: 'flame',
-    features: ['50%-kal alacsonyabb költség', 'Környezetbarát', 'Gyors megtérülés']
+    title: 'Villanyszerelés',
+    description: 'Villanyszerelők is vagyunk, így bármilyen klíma bekötési igényt meg tudunk oldani. Szakszerű elektromos munkák.',
+    icon: 'zap',
+    features: ['Klíma bekötés', 'Elektromos hálózat kiépítés', 'Biztonsági felülvizsgálat']
   },
   {
     id: 3,
@@ -33,6 +34,13 @@ export const services = [
     description: 'Éves tisztítás és karbantartás, hogy ne legyen koszos és ne fogyasszon sokat a gép.',
     icon: 'wrench',
     features: ['Éves szerviz', 'Hatékonyság növelés', 'Megelőző karbantartás']
+  },
+  {
+    id: 4,
+    title: 'Klímajavítás',
+    description: 'Gyors és hatékony javítási szolgáltatás minden klímatípushoz. Diagnosztika és alkatrészcsere garanciával.',
+    icon: 'tool',
+    features: ['Gyors hibaelhárítás', 'Eredeti alkatrészek', 'Garanciális javítás']
   }
 ];
 
@@ -43,7 +51,7 @@ export const testimonials = [
     location: 'Dunakeszi',
     text: 'Nagyon rendesek voltak a srácok, nem hagytak port a fúrás után a szőnyegen! Precíz munka, ajánlom mindenkinek.',
     rating: 5,
-    date: '2024.11'
+    date: '2025.11'
   },
   {
     id: 2,
@@ -51,15 +59,15 @@ export const testimonials = [
     location: 'Budapest, XIII. kerület',
     text: 'Végre egy klímaszerelő cég, ahol tényleg 48 órán belül visszahívtak! A telepítés gyors és szakszerű volt, a fiúk mindent tisztán hagytak.',
     rating: 5,
-    date: '2024.10'
+    date: '2025.10'
   },
   {
     id: 3,
     name: 'Szabó András',
     location: 'Gödöllő',
-    text: 'A gázfűtés kiváltására kerestem megoldást. A Klima97 csapata részletesen elmagyarázta a lehetőségeket, és tökéletes rendszert telepítettek. A villanyszámlám fele lett!',
+    text: 'A gázfűtés kiváltására kerestem megoldást. A Klima97 csapata részletesen elmagyarázta a lehetőségeket, és tökéletes rendszert telepítettek. A fűtésszámlám fele lett!',
     rating: 5,
-    date: '2024.09'
+    date: '2026.01'
   },
   {
     id: 4,
@@ -67,7 +75,7 @@ export const testimonials = [
     location: 'Vác',
     text: 'Profi hozzáállás elejétől a végéig. Az árajánlat fix volt, nem kellett plusz költségekkel számolnom. A beüzemelés után még megtanítottak a távirányító használatára is.',
     rating: 5,
-    date: '2024.12'
+    date: '2025.12'
   }
 ];
 
@@ -77,6 +85,7 @@ export const brands = [
   'AUX',
   'Polar',
   'Daikin',
+  'Fujitsu',
   'Mitsubishi',
   'Midea',
   'TCL'
@@ -108,13 +117,13 @@ export const workProcess = [
 export const faqs = [
   {
     id: 1,
-    question: 'Mikor kell elvégezni a karbantartást?',
+    question: 'Mikor kell elvégezni a klíma karbantartást?',
     answer: 'Az éves karbantartást ideális esetben évente egyszer, a fűtési/hűtési szezon előtt érdemes elvégezni. Ezt általában tavasszal vagy ősszel javasoljuk. A rendszeres karbantartás meghosszabbítja a klíma élettartamát és csökkenti az energiafogyasztást.'
   },
   {
     id: 2,
-    question: 'Milyen márkát érdemes választani?',
-    answer: 'A márkaválasztás függ a költségvetéstől és az igényektől. Megfizethető kategóriában a Gree, AUX és Midea kiváló ár-érték arányt kínál. Prémium minőségben a Daikin és Mitsubishi a legmegbízhatóbb. Szívesen segítünk a kiválasztásban az ingyenes felmérés során!'
+    question: 'Milyen klíma márkát érdemes választani?',
+    answer: 'A márkaválasztás függ a költségvetéstől és az igényektől. Megfizethető kategóriában a Gree, AUX és Midea kiváló ár-érték arányt kínál. Prémium minőségben a Daikin, Fujitsu és Mitsubishi a legmegbízhatóbb. Szívesen segítünk a kiválasztásban az ingyenes felmérés során!'
   },
   {
     id: 3,
@@ -123,7 +132,7 @@ export const faqs = [
   },
   {
     id: 4,
-    question: 'Mennyi idő alatt történik a telepítés?',
+    question: 'Mennyi idő alatt történik a klíma telepítés?',
     answer: 'A felmérést követően általában 5-10 napon belül meg tudjuk csinálni a telepítést. Sürgős esetben akár 48 órán belül is tudunk szerelni. Egy átlagos lakásklíma telepítése 4-6 órát vesz igénybe.'
   },
   {

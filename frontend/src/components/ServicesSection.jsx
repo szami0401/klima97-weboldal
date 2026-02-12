@@ -1,11 +1,12 @@
 import React from 'react';
-import { Snowflake, Flame, Wrench, ArrowRight } from 'lucide-react';
+import { Snowflake, Zap, Wrench, Settings, ArrowRight } from 'lucide-react';
 import { services } from '../data/mockData';
 
 const iconMap = {
   snowflake: Snowflake,
-  flame: Flame,
-  wrench: Wrench
+  zap: Zap,
+  wrench: Wrench,
+  tool: Settings
 };
 
 const ServicesSection = () => {
@@ -25,21 +26,21 @@ const ServicesSection = () => {
           </p>
         </div>
 
-        <div className="grid md:grid-cols-3 gap-8 mb-12">
+        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
           {services.map((service, index) => {
             const Icon = iconMap[service.icon];
-            const isMiddle = index === 1;
+            const isPopular = service.isPopular;
             
             return (
               <div 
                 key={service.id}
                 className={`group relative bg-white rounded-3xl p-8 transition-all duration-300 hover:-translate-y-3 ${
-                  isMiddle 
-                    ? 'shadow-2xl md:scale-105 border-2 border-[#4A9FD8]' 
+                  isPopular 
+                    ? 'shadow-2xl lg:scale-105 border-2 border-[#4A9FD8]' 
                     : 'shadow-lg hover:shadow-2xl'
                 }`}
               >
-                {isMiddle && (
+                {isPopular && (
                   <div className="absolute -top-4 left-1/2 transform -translate-x-1/2 bg-gradient-to-r from-[#FF6B4A] to-[#FF8C6B] text-white px-4 py-1 rounded-full text-sm font-bold">
                     Legnépszerűbb
                   </div>
@@ -47,7 +48,7 @@ const ServicesSection = () => {
 
                 {/* Icon */}
                 <div className={`w-16 h-16 rounded-2xl flex items-center justify-center mb-6 transition-transform group-hover:scale-110 ${
-                  isMiddle 
+                  isPopular 
                     ? 'bg-gradient-to-br from-[#FF6B4A] to-[#FF8C6B]' 
                     : 'bg-gradient-to-br from-[#4A9FD8] to-[#3B7EA8]'
                 }`}>
@@ -77,7 +78,7 @@ const ServicesSection = () => {
                 <button 
                   onClick={scrollToContact}
                   className={`w-full py-3 px-6 rounded-full font-semibold transition-all duration-300 flex items-center justify-center gap-2 group ${
-                    isMiddle
+                    isPopular
                       ? 'bg-gradient-to-r from-[#FF6B4A] to-[#FF8C6B] text-white hover:shadow-lg hover:shadow-[#FF6B4A]/30'
                       : 'bg-slate-100 text-slate-700 hover:bg-slate-200'
                   }`}

@@ -18,9 +18,9 @@ const HomePage = () => {
       <Header isMenuOpen={isMenuOpen} setIsMenuOpen={setIsMenuOpen} />
       <main>
         <HeroSection />
-        <ProblemSolutionSection />
         <ServicesSection />
         <WorkProcessSection />
+        <ProblemSolutionSection />
         <TrustSection />
         <TestimonialsSection />
         <FAQSection />
