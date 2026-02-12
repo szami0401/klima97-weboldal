@@ -96,13 +96,6 @@ const HeroSection = () => {
                 Ingyenes felmérést kérek!
                 <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
               </button>
-
-              <a 
-                href="#arlista"
-                className="bg-white/10 backdrop-blur-sm text-white border-2 border-white/30 px-8 py-4 rounded-full font-bold text-lg hover:bg-white/20 transition-all duration-300 flex items-center justify-center gap-2"
-              >
-                Téli árlistánk
-              </a>
             </div>
           </div>
 
